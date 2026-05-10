@@ -1,0 +1,190 @@
+
+\documentclass[a4paper, 25pt]{article}
+\usepackage[T2A]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage[russian]{babel}
+\usepackage{tikz}
+\usepackage{amscd}
+\usepackage[inline]{enumitem}
+\usepackage{amsmath}
+\usepackage{dsfont}
+\usepackage{indentfirst}
+\usepackage{amssymb}
+\usepackage{amsfonts}
+\usepackage{amsthm}
+\usepackage{epigraph}
+\usepackage{icomma}
+\usepackage{pgfplots}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{bm}
+\usepackage[unicode, pdftex]{hyperref}
+\captionsetup[figure]{name=Рис. }
+\pgfplotsset{compat=1.18, width=12cm}
+\renewcommand{\thesection}{\arabic{section}}
+\renewcommand{\baselinestretch}{1.0}
+\renewcommand\normalsize{\sloppypar}
+\setlength{\topmargin}{-0.5in} 
+\setlength{\textheight}{9.1in}
+\setlength{\oddsidemargin}{-0.3in}
+\setlength{\textwidth}{7in}
+\setlength{\parindent}{0ex}
+\setlength{\parskip}{1ex}
+\setlength{\parindent}{10pt}
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.95,0.95,0.92}
+
+\lstdefinestyle{mystyle}{
+    backgroundcolor=\color{backcolour},   
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize,
+    breakatwhitespace=false,         
+    breaklines=true,                 
+    captionpos=b,                    
+    keepspaces=true,                 
+    numbers=left,                    
+    numbersep=5pt,                  
+    showspaces=false,                
+    showstringspaces=false,
+    showtabs=false,                  
+    tabsize=2
+}
+
+\lstset{style=mystyle}
+\usepackage{amsfonts} % Required for inserting images
+
+\title{\vspace{-3cm}\textbf{\Large Федеральное государственное автономное образовательное учреждение высшего образования}\vspace{0.5cm}\\
+\textbf{\Large Национальный исследовательский университет ИТМО}\vspace{2cm}\\
+{Факультет систем управления и робототехники}\vspace{2cm}\\
+\textbf{\Huge Лабораторная работа №0.}\vspace{0.5cm}}\\
+\author{Тарасова Д.А., группа R3342}
+\date{Преподаватель: Усачёва Д.М., поток МО 1.1 R}
+
+\begin{document}
+
+\maketitle
+
+
+\vfill
+
+\begin{center}
+\textbf{Санкт-Петербург}
+\end{center}
+
+\newpage
+
+\tableofcontents
+\newpage
+
+
+\maketitle
+\section{Задание 1}
+\subsection{Цель}
+Поразмышлять о своих целях и задачах на новый семестр.
+
+\subsection{Задачи}
+
+\begin{itemize}
+    \item С помощью веб-интерфейса GitHub создайте файл goals.md в своем репозитории.
+    \item Используя язык разметки markdown, создайте заголовки "Мой опыт" и "Мои цели"
+    \item Напишите один абзац (1-5 предложений) о своем опыте по разработке программного обеспечения. Добавьте работающую ссылку в написанный текст (например, на ваш профиль в GitHub).
+    \item Создайте нумерованный список из 2 или 3 целей, которых планируете достичь в рамках данного курса.
+    \item Создайте ненумерованный список из 3-9 задач, над которыми собираетесь работать в рамках данного курса для достижения поставленных целей.
+    \item Создайте папку resources в корне репозитория. Загрузите в эту папку изображение (.png/.jpg/.jpeg) и добавьте его в ваш .md файл.
+    \item Не забудьте закоммитить файлы в свой репозиторий на GitHub.
+    \item Проверьте, что созданный .md файл отформатирован и отображается при предпросмотре именно так, как планировалось.
+    
+\end{itemize}
+
+\subsection{Ход решения}
+
+Итак, я создала файл goals.md, как и просили, а далее выполнила пункты, которые указаны выше.
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\linewidth]{1.png}
+    \caption{Файл goals.md, заполнен с использованием языка разметки markdown}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{res_img.png}
+    \caption{Создан репозиторий и вложена фотография, которая потом используется в goals.md}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=1\linewidth]{image.png}
+    \caption{Файл goals.md, итоговый вид}
+    \label{fig:placeholder}
+\end{figure}
+
+Все поставленные задачи выполнены.
+
+\section{Задание 2}
+
+\subsection{Цель}
+Научиться использовать git из командной строки
+
+\subsection{Задачи}
+\begin{itemize}
+    \item Ознакомьтесь с инструкцией по работе с git и github из командной строки.
+    \item Клонируйте свой репозиторий на локальный компьютер используя команду git clone <ссылка на ваш репозиторий> из командной строки.
+    \item Создайте новый файл info.md в своей локальной копии репозитория.
+    \item Запишите в этот файл свое ФИО (полностью), название используемой операционной системы, текущие дату и время, - каждый элемент с новой строки (всего получится 3 строки).
+    \item Выполните команды git add info.md и git commit в командной строке.
+    \item Введите краткое описание коммита.
+    \item Выполните команду git push.
+    \item Создайте папку data в корне репозитория и в ней файл dataset.csv. Создайте файл .gitignore, в который добавьте строку data/. Далее закоммитьте .gitignore и попробуйте закоммитить data/dataset.csv, после чего отправьте коммиты в репозиторий на github.com с помщью git push. Объясните полученный результат в отчёте.
+    
+\end{itemize}
+\subsection{Ход работы}
+Прочитав инструкцию по работе с гитом и гитхабом, я ошибочно решила, что мне лучше скачать zip файл репозитория, чем сделать git clone. Из-за этого решения у меня пошло очень много ошибок, следовательно нечаянно появилась ветка master с файлом info.md. Прошу меня за это сильно не ругать, я уже со всеми ошибками разобралась.
+
+Я решила откатиться к 2 шагу работы и всё-таки сделать git clone. Это было лучшее решение. Дальше уже всё пошло хорошо, я сделала еще раз файл info.md, а также директорию data с файлом dataset.csv, и файл .gitignore, в котором написала /data. Запись чуть-чуть отличается от предложенной, но суть не меняется:
+\begin{itemize}
+    \item Правила игнорирования Git задаются в файле .gitignore в корневом каталоге репозитория. Тем не менее вы можете определить несколько файлов .gitignore в разных каталогах репозитория. Каждый шаблон из конкретного файла .gitignore проверяется относительно каталога, в котором содержится этот файл.
+\end{itemize}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{info.png}
+    \caption{Файл info.md}
+    \label{fig:placeholder}
+\end{figure}
+
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{info_commit.png}
+    \caption{Работа в git bash с файлом info.md}
+    \label{fig:placeholder}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{data.png}
+    \caption{Добавление data в репозиторий}
+    \label{fig:placeholder}
+\end{figure}
+
+Можно принудительно сделать коммит игнорируемого файла в репозиторий с помощью команды git add с параметром -f.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\linewidth]{repos.png}
+    \caption{Мой итоговый репозиторий}
+    \label{fig:placeholder}
+\end{figure}
+
+\end{document}
